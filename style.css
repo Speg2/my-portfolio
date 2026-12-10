@@ -123,3 +123,218 @@ footer {
 footer a {
     margin: 1%;
 }
+
+.reference-letters {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 20px;
+}
+
+.reference {
+    width: 50%;
+    text-align: center;
+}
+
+.reference iframe {
+    width: 100%;
+    height: 800px;
+    border: 1px solid black;
+}
+
+.reference a {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.reference a:hover {
+    background-color: #444444;
+}
+
+/* Experience Page */
+
+.experience-content {
+    width: 95%;
+    max-width: 1100px;
+    margin: 0 auto 30px auto;
+}
+
+.experience-content h2 {
+    text-align: left;
+    border-bottom: 2px solid #666666;
+    padding-bottom: 10px;
+    margin-top: 35px;
+}
+
+.experience-card {
+    background-color: #484848;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.experience-card h3 {
+    text-align: left;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.experience-card h4 {
+    text-align: left;
+    color: lightblue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.experience-card p {
+    text-align: left;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.experience-card .experience-date {
+    color: #cccccc;
+    font-size: 15px;
+}
+
+.experience-card ul {
+    padding-left: 25px;
+    font-size: 16px;
+}
+
+.experience-card li {
+    margin-bottom: 8px;
+}
+
+.project-container {
+    display: flex;
+    gap: 20px;
+}
+
+.project-container .experience-card {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-link {
+    display: block;
+    background-color: black;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+    margin-top: auto;
+    text-align: center;
+}
+
+.project-link:hover {
+    background-color: #222222;
+    color: lightblue;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+    .project-container {
+        flex-direction: column;
+    }
+}
+
+/* About Page */
+
+.skill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-container span {
+    background-color: #333333;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.interest-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.interest-container .experience-card {
+    margin-bottom: 0;
+}
+
+.experience-card hr {
+    border: none;
+    border-top: 1px solid #666666;
+    margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .interest-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Contact Page */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact-card {
+    background-color: #484848;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.contact-card h3 {
+    color: lightblue;
+    margin-top: 10px;
+}
+
+.contact-card p {
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+.social-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin: 10px auto;
+}
+
+.contact-card .project-link {
+    margin-top: auto;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .social-container {
+        grid-template-columns: 1fr;
+    }
+}
